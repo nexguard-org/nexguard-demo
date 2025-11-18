@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexGuard</title>
+    <style>
+        * {
+            margin: 0;
+            box-sizing: border-box;
+        }
+        body, html {
+            min-height: 100vh;
+        }
+        body {
+            display: flex;
+            justify-content: center;
+            gap: 100px;
+            align-items: center;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: black;
+        }
+        .top {
+            display: flex;
+            background-color: #0d2a27;
+            padding: 20px 200px 20px 10px;
+            align-items: center;
+            gap: 10px;
+        }
+        .pic {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgb(106, 0, 0);
+            border-radius: 10000px;
+        }
+        .cell {
+            display: flex;
+            flex-direction: column;
+            color: white;
+            background-color: #040e0d;
+            height: 98vh;
+            border-radius: 20px;
+            overflow: hidden;
+            width: 400px;
+        }
+        .msg {
+            background-color: #7a7a7a;
+            width: fit-content;
+            padding: 10px;
+            border-radius: 10px;
+            margin: 10px 5px 0 5px;
+            white-space: pre-wrap;
+        }
+        .msgs {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+        .remain {
+            font-family: cursive;
+            text-orientation: upright;
+            writing-mode: vertical-lr;
+            align-self: center;
+            flex: 1;
+            text-align: center;
+            font-size: 5em;
+        }
+    </style>
+</head>
+<body>
+    <div class="cell">
+        <div class="top">
+            <b class="pic">FG</b>
+            <b>5581213546789</b>
+        </div>
+        <div class="msgs">
+            <div class="msg">Olá Arthur, sou Renato da FgBank</div>
+            <div class="msg">Preciso confirmar algumas informações suas para completar seu cadastro</div>
+            <div class="remain">...</div>
+        </div>
+    </div>
+    <div class="cell">
+        <div class="top">
+            <b class="pic">FG</b>
+            <b>5581213547689</b>
+        </div>
+        <div class="msgs">
+            <div class="msg">Olá ARTHUR, sou RENATO da FgBank</div>
+            <div class="msg">Precisamos confirmar suas informações para completar seu cadastro...</div>
+            <div class="remain">...</div>
+        </div>
+    </div>
+</body>
+</html>
